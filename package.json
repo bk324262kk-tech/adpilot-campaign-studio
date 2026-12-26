@@ -1,0 +1,14 @@
+{
+  "name": "adpilot-campaign-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent browser-based planning workspace for Meta Ads campaigns",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node --check dist/app.js && node --check scripts/serve.mjs && node --check tests/qa.mjs",
+    "test": "npm run check && node tests/qa.mjs",
+    "build": "npm run check"
+  }
+}

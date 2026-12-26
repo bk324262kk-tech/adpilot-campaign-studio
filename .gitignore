@@ -1,0 +1,20 @@
+# No dependency folders or local environment secrets
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local ad exports, media and archives must not be committed
+exports/
+private/
+*.zip
+
+# dist/ is deliberately tracked: it contains the hand-written static app.
